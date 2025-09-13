@@ -1,0 +1,15 @@
+﻿.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vspscc
+*.vssscc
+*.dbmdl
+*.log
+*.ldf
+*.mdf
+*.pdb
+*.cache
+*.exe
+*.dll
